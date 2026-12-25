@@ -1,0 +1,68 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments & package managers
+.venv/
+venv/
+ENV/
+env/
+.conda/
+.python-version
+__pypackages__/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Testing, coverage & linters/type checkers
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.pyre/
+.pytype/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Logs & local DBs
+*.log
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
