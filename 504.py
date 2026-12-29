@@ -1,0 +1,9 @@
+n = int(input())
+g = n % 3
+c = (n+1) % 3
+v = (n+2) % 3
+lst = ["", "", ""]
+lst[g] = "G"
+lst[c] = "C"
+lst[v] = "V"
+print(*lst, sep="")
