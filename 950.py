@@ -1,0 +1,1 @@
+print(*[chr(x+97) for x in map(len, input().split("1"))][:-1], sep="")
